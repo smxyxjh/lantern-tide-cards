@@ -1,8 +1,8 @@
 # Lantern Tide — a card duel on the night water
 
-![make.fun](https://make.fun/badge.svg)
-![rank](https://make.fun/badge/best-card-game-20261218-0000/smxyxjh/lantern-tide-cards/rank.svg)
-![reward](https://make.fun/badge/best-card-game-20261218-0000/smxyxjh/lantern-tide-cards/reward.svg)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/smxyxjh/lantern-tide-cards/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/smxyxjh/lantern-tide-cards/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 Entered in the make.fun bounty [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000).
 
